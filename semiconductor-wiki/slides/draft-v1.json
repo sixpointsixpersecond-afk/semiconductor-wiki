@@ -1,0 +1,83 @@
+{"meta":{"title":"台灣半導體入門：一顆晶片怎麼從設計走到你手上","version":"v1"},
+"slides":[
+{"id":"s01","layout":"cover","title":"台灣半導體入門","claims":[{"t":"一顆晶片怎麼從設計走到你手上","refs":["overview"]}]},
+{"id":"s02","layout":"goals","title":"學完這份簡報，你可以","claims":[
+ {"t":"說出一顆晶片從設計到封裝的三個階段","refs":["supply-chain"]},
+ {"t":"解釋為什麼「幾奈米」不是真的尺寸","refs":["process-node"]},
+ {"t":"說明台積電的晶圓代工模式為什麼重要","refs":["foundry-model"]},
+ {"t":"看出台灣的優勢，也看出集中帶來的風險","refs":["why-taiwan"]}],
+ "notes":"先告訴聽眾這份簡報要帶走什麼。四個目標對應後面四個段落。"},
+{"id":"s03","layout":"content","title":"晶片是什麼？","defines":["晶圓","IC"],"claims":[
+ {"t":"晶圓：以高純度矽做成的圓片，電路會一層層做在上面","refs":["glossary"]},
+ {"t":"矽來自石英砂，先純化到 98% 以上，再提煉成多晶矽","refs":["wafer-fabrication"]},
+ {"t":"IC（積體電路）：在矽晶圓上用多層電路與元件做成的晶片","refs":["glossary"]},
+ {"t":"一顆手機晶片上有數十億個電晶體","refs":["wafer-fabrication"]}],
+ "notes":"先建立最基本的畫面：沙子變成矽，矽變成圓片，電路做在圓片上。"},
+{"id":"s04","layout":"flow","title":"一顆晶片的旅程","claims":[
+ {"t":"設計：把規格變成電路圖","refs":["supply-chain"]},
+ {"t":"製造：把電路印到矽晶圓上","refs":["supply-chain"]},
+ {"t":"封裝測試：切下、包起來、檢查","refs":["supply-chain"]}],
+ "notes":"這是整份簡報的地圖，後面每一段都會回到這三個階段。"},
+{"id":"s05","layout":"content","title":"第一站：設計","defines":["EDA","IP","光罩","fabless"],"claims":[
+ {"t":"設計有五步：規格、邏輯設計、電路佈局、模擬、光罩製作","refs":["chip-design"]},
+ {"t":"EDA 是設計用的軟體工具，IP 是可重複使用的已驗證設計","refs":["glossary"]},
+ {"t":"光罩：印有電路圖樣的模板，交給工廠使用","refs":["glossary"]},
+ {"t":"fabless：只做設計、把製造外包的公司","refs":["glossary"]}],
+ "notes":"設計公司不一定有工廠，這是理解下一站代工的伏筆。"},
+{"id":"s06","layout":"loop","title":"第二站：一層一層印電路","defines":["微影"],"claims":[
+ {"t":"一層電路的流程：薄膜、光阻、顯影、蝕刻、去除光阻","refs":["wafer-fabrication"]},
+ {"t":"整套流程要重複數十次，才能疊出一顆完整的 IC","refs":["wafer-fabrication"]},
+ {"t":"把圖樣投影到晶圓的步驟叫微影","refs":["euv-lithography"]}],
+ "notes":"用蓋房子比喻：一層樓一層樓蓋，每層都要重複類似的工序。"},
+{"id":"s07","layout":"content","title":"台積電與晶圓代工","defines":["晶圓代工"],"claims":[
+ {"t":"1987 年，張忠謀創辦台積電，開創專業晶圓代工模式","refs":["foundry-model","tsmc"]},
+ {"t":"晶圓代工：只負責製造，不自己設計與銷售晶片","refs":["glossary"]},
+ {"t":"設計公司可專心設計，製造交給台積電","refs":["foundry-model"]},
+ {"t":"2024 年，台積電在純代工市場的估計市占約 64%","refs":["foundry-model"]},
+ {"t":"台積電市占超過六成","refs":["tsmc"]}],
+ "notes":"強調兩件事：它不設計晶片；64% 是純代工市場的估計值。"},
+{"id":"s08","layout":"content","title":"「3 奈米」到底是什麼？","defines":["製程節點"],"claims":[
+ {"t":"製程節點：製程世代的名稱，不等於晶片上真實的尺寸","refs":["glossary"]},
+ {"t":"1990 年代中期以前，節點大致等於電晶體的閘極長度","refs":["process-node"]},
+ {"t":"後來節點數字與實際尺寸脫鉤，專家說它已「完全沒有意義」","refs":["process-node"]},
+ {"t":"7 奈米電晶體的實際閘極長度約 15 奈米","refs":["process-node"]}],
+ "notes":"這是最常見的誤解，值得多講一下。"},
+{"id":"s09","layout":"content","title":"只有一家公司做得出的機器","defines":["EUV","DUV"],"claims":[
+ {"t":"EUV：用 13.5 奈米波長的光，負責晶片最精細的層","refs":["euv-lithography"]},
+ {"t":"DUV：負責較粗的層，與 EUV 並行使用","refs":["glossary"]},
+ {"t":"文章稱 ASML 是唯一能製造 EUV 機台的公司","refs":["asml"]},
+ {"t":"2022 年每台最高約 2 億美元，只賣給 5 家晶片製造商","refs":["euv-lithography"]}],
+ "notes":"台灣的先進製程，建立在一家荷蘭公司的機器上。"},
+{"id":"s10","layout":"content","title":"第三站：封裝與先進封裝","defines":["封裝","先進封裝","中介層","HBM","CoWoS"],"claims":[
+ {"t":"封裝：切下晶粒後的保護外殼，負責固定、散熱與連接","refs":["glossary"]},
+ {"t":"先進封裝：把多顆晶片靠近連接，延續效能成長","refs":["advanced-packaging"]},
+ {"t":"CoWoS：邏輯晶片與 HBM 放在中介層上，再接到基板","refs":["advanced-packaging"]},
+ {"t":"HBM 是高頻寬記憶體；中介層是承載並連接它們的中間層","refs":["glossary"]}],
+ "notes":"AI 晶片需要這種封裝，因為單靠縮小電路已經不夠。"},
+{"id":"s11","layout":"content","title":"台灣在全球的位置","claims":[
+ {"t":"2022 年，10 奈米以下的邏輯晶片，台灣產量占 69%","refs":["geographic-concentration"]},
+ {"t":"報告稱，10 奈米以下的產能，92% 位於台灣","refs":["geographic-concentration"]},
+ {"t":"預測到 2032 年，台灣在先進製程仍占 47%，美國 28%","refs":["geographic-concentration"]},
+ {"t":"92% 是「產能」，69% 是「產量」，年份與指標不同，不能直接比較","refs":["geographic-concentration"]}],
+ "notes":"把兩個看起來矛盾的數字講清楚，是這頁的重點。"},
+{"id":"s12","layout":"content","title":"集中的風險","claims":[
+ {"t":"價值鏈上有超過 50 個環節，單一地區占 65% 以上","refs":["geographic-concentration"]},
+ {"t":"全球約 75% 的製造產能在中國與東亞，地震頻繁","refs":["geographic-concentration"]},
+ {"t":"完全自給自足要多花約 1 兆美元，價格漲 35% 至 65%","refs":["geographic-concentration"]},
+ {"t":"報告出自主張政府補貼的產業協會，立場要一併考慮","refs":["geographic-concentration"]}],
+ "notes":"集中帶來效率，也帶來風險；分散要付出價格。"},
+{"id":"s13","layout":"myths","title":"三個常見誤解","claims":[
+ {"t":"誤解：3 奈米就是電路只有 3 奈米寬　→　它只是世代名稱","refs":["process-node"]},
+ {"t":"誤解：ASML 做晶片　→　它做的是印電路的機器","refs":["asml"]},
+ {"t":"誤解：台積電設計晶片　→　它只負責製造","refs":["foundry-model"]}],
+ "notes":"把前面的重點用誤解的形式再複習一次。"},
+{"id":"s14","layout":"quiz","title":"小測驗","quiz":[
+ {"q":"台積電的商業模式是什麼？","options":["設計並銷售晶片","只負責製造，不設計","製造曝光機","封裝測試"],"answer":1,"refs":["foundry-model"]},
+ {"q":"「3 奈米」指的是什麼？","options":["電晶體真實寬度","製程世代的名稱","晶片厚度","波長"],"answer":1,"refs":["process-node"]},
+ {"q":"EUV 機台目前由誰製造？","options":["台積電","三星","ASML","Intel"],"answer":2,"refs":["asml"]}]},
+{"id":"s15","layout":"glossary","title":"名詞表","claims":[
+ {"t":"晶圓、IC、EDA、IP、fabless、光罩、微影","refs":["glossary"]},
+ {"t":"晶圓代工、製程節點、EUV、DUV","refs":["glossary"]},
+ {"t":"封裝、先進封裝、CoWoS、HBM、中介層","refs":["glossary"]}]},
+{"id":"s16","layout":"sources","title":"資料來源","claims":[{"t":"本簡報所有內容皆來自 Wiki，Wiki 再對應 11 份原始資料","refs":["overview"]}]}
+]}
